@@ -35,6 +35,6 @@ docker-compose up -d
 ## Automated Builds
 
 This image is automatically rebuilt:
-- On every push to `master`
+- On every push to `main`
 - Weekly (to pick up new Duo Authentication Proxy releases)
 - Manually via workflow dispatch
